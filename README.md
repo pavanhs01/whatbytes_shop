@@ -4,7 +4,7 @@ Whatbytes Shop is a responsive e-commerce demo built with Next.js. It includes a
 
 ## Deployment
 
-**Vercel deployment URL:** _Paste your deployed Vercel URL here._
+**Vercel deployment URL: https://whatbytes-shop-one.vercel.app/
 
 ## Features
 
